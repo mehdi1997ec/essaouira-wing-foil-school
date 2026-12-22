@@ -1,0 +1,21 @@
+{
+  "name": "Essaouira Wing Foil School",
+  "short_name": "Essaouira Wing Foil",
+  "description": "Wing foil, surf and kitesurf lessons, rentals and packages on Essaouira Main Beach, Morocco.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#031A2B",
+  "theme_color": "#031A2B",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

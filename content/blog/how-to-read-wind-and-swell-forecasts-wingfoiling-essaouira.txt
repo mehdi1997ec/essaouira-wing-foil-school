@@ -1,0 +1,223 @@
+id: how-to-read-wind-and-swell-forecasts-wingfoiling-essaouira
+date: 2026-12-19
+image: assets/gallery/wingfoil-19.webp
+
+=== en ===
+slug: read-wind-swell-forecasts-wingfoiling-essaouira
+title: How to Read Wind and Swell Forecasts for Wingfoiling in Essaouira
+description: Learn to read Essaouira wind and swell forecasts like an instructor: knots and gusts, trade-wind direction, swell height/period, tides, morning vs afternoon patterns, safety margins and session planning.
+category: Seasons & Spots
+image_alt: Instructor checking wind forecasts before wingfoil lessons in Essaouira, Morocco
+---
+A forecast app showing "18 knots" tells you almost nothing on its own. Is that a steady 18 or gusting 25? Onshore or side-shore? Building all afternoon or collapsing by lunch? Reading an Essaouira forecast properly is a skill — and once you have it, you can plan lessons, rental sessions and holiday days around the ocean instead of being surprised by it.
+
+This guide teaches the exact reading method our instructors use each morning before sessions in Essaouira Bay: wind speed and gusts, direction relative to the coast, swell height/period/direction, tides, and the daily trade-wind rhythm — plus how we convert all of it into a safe, fun session plan.
+
+> **In short:** Read four layers — **wind speed + gusts**, **direction vs coastline**, **swell (height/period/direction)**, and **tide/time pattern**. Then let your instructor make the final go/no-go call on the beach. Forecasts guide; professionals decide. Book [lessons](@lessons) or ask us on [WhatsApp](wa:).
+
+## 1. Wind speed and gusts: the numbers that actually matter
+
+Forecasts show sustained wind and gusts separately — both matter:
+- **Sustained wind** is the average strength: your general power level for wing sizing and foil choice
+- **Gusts** are the peaks: a forecast of "15 gusting 22 knots" means comfortable riding punctuated by strong pulls you must handle with wing angle and body position
+
+For wingfoiling, gust *spread* matters more than the headline number. A steady 16 knots is easier to learn in than 12 gusting to 24. Essaouira's trade wind is comparatively steady by Atlantic standards — one of the reasons the bay is such a good classroom.
+
+Rough session guide (adult rider, instructor-confirmed daily):
+- **Beginners:** ~8–15 knots ideal for first flights
+- **Intermediates:** ~12–20 knots for manoeuvre work
+- **Stronger riders:** 18+ knots on appropriately smaller wings
+
+## 2. Wind direction: relative to the Essaouira coastline
+
+Direction is read *relative to the beach*, not as an abstract compass point:
+- **Cross-shore winds** (blowing sideways along the beach) are the friendliest for learning: easy exits, predictable drift, simple returns
+- **Onshore winds** push you toward the beach: shorter runs, easier exits, choppier near-shore water
+- **Side-shore/offshore components** push you out to sea: advanced territory, never beginner weather
+
+Essaouira's prevailing trade wind generally works along and onto the coast in workable angles — but the exact morning direction decides which part of the bay our zones use that day. Your instructor briefs this before you enter the water, every session.
+
+## 3. Swell: height is only half the story
+
+Swell forecasts give three numbers, all important:
+- **Height:** the size of the waves arriving — small (under ~1 m) is learning-friendly; larger swell belongs to surf-first days
+- **Period:** seconds between wave sets. Long period = powerful, organised groundswell; short period = disorganised wind-chop
+- **Direction:** where the swell travels from determines which beaches light up and which stay sheltered
+
+For wingfoil sessions in the bay, small-to-moderate, longer-period swell with the right direction can actually *help* progression (smooth faces to carve), while large, short-period chop belongs to surf or to rest-day territory. This is precisely the daily call our instructors make with [surf swaps](@surf) when wings stay on the beach.
+
+## 4. Tide and the Essaouira daily rhythm
+
+Tides shift where the shallow learning water sits in the bay and how currents run along the beach. Combined with the thermal rhythm — lighter mornings, stronger afternoon trade wind (see our [summer guide](@post:wingfoiling-essaouira-summer-june-august-trade-winds)) — the practical reading is:
+- **Morning:** lighter wind, often cleaner water → beginners' first flights, precision drills
+- **Afternoon:** full trade wind → powered runs, manoeuvre training, stronger-wind technique
+
+Your session time in [lessons](@lessons) and [packages](@packages) is placed inside this rhythm by design, not by clock habit.
+
+## 5. How our instructors turn forecasts into your session
+
+Each morning the team checks wind, gusts, swell and tide together, then:
+1. Chooses the bay zone matched to your level and the day's pattern
+2. Sizes your **2027 Duotone & Eleveight** wing, board and foil to the *actual* forecast window of your session
+3. Briefs direction, boundaries and right-of-way before you enter the water
+4. Supervises with **walkie-talkie radio helmets** and **beach-quad support** (no rescue boat), ready to adjust wing size or zone if conditions evolve faster than forecast
+
+The forecast proposes; the ocean disposes; the instructor decides. That professional layer is the real safety system — an app alone never puts you in the water responsibly.
+
+## Frequently asked questions
+
+1. **Which forecast app should I use?** Any reputable wind/swell app showing sustained wind, gusts, swell height/period/direction and tide; then confirm with your instructor on the beach.
+2. **What wind do I need as a beginner?** Roughly 8–15 knots of steady breeze is the learning sweet spot; we resize wings to the day.
+3. **Can forecasts be wrong?** Yes — Atlantic days evolve. That is why morning zone checks, radio supervision and resizing exist.
+4. **Big swell forecast — is my wingfoil lesson cancelled?** Not necessarily: we may move zones, swap to surf, or retime — your instructor will propose the best plan for your level.
+
+> Plan your days like a local: book [lessons](@lessons), see [packages](@packages), or [message us on WhatsApp](wa:) and we will read this week's forecast with you.
+
+=== fr ===
+slug: lire-previsions-vent-houle-wingfoil-essaouira
+title: Comment lire les prévisions de vent et de houle pour le wingfoil à Essaouira
+description: Apprenez à lire les prévisions de vent et de houle à Essaouira comme un moniteur : nœuds et rafales, direction des alizés, hauteur/période de houle, marées, rythmes matin/après-midi et marges de sécurité.
+category: Saisons & Spots
+image_alt: Moniteur vérifiant les prévisions de vent avant des cours de wingfoil à Essaouira, au Maroc
+---
+Une application météo affichant « 18 nœuds » ne vous dit presque rien à elle seule. S'agit-il d'un 18 régulier ou de rafales à 25 ? Vent de terre ou de travers ? En construction tout l'après-midi ou en chute à midi ? Lire correctement une prévision à Essaouira est une compétence — et une fois acquise, vous pouvez planifier cours, locations et journées de vacances autour de l'océan au lieu d'être surpris par lui.
+
+Ce guide enseigne la méthode de lecture exacte que nos moniteurs utilisent chaque matin avant les sessions dans la baie d'Essaouira : vitesse du vent et rafales, direction par rapport à la côte, hauteur/période/direction de la houle, marées, et le rythme quotidien des alizés — plus comment nous convertissons tout cela en un plan de session sûr et amusant.
+
+> **En bref :** Lisez quatre couches — **vitesse du vent + rafales**, **direction par rapport à la côte**, **houle (hauteur/période/direction)**, et **marée/rythme horaire**. Puis laissez votre moniteur prendre la décision finale départ/annulation sur la plage. Les prévisions guident ; les professionnels décident. Réservez des [cours](@lessons) ou demandez-nous sur [WhatsApp](wa:).
+
+## 1. Vitesse du vent et rafales : les chiffres qui comptent vraiment
+
+Les prévisions affichent le vent moyen et les rafales séparément — les deux comptent :
+- **Le vent moyen** est la force générale : votre niveau de puissance de base pour le choix de la taille d'aile et du foil
+- **Les rafales** sont les pics : une prévision « 15 rafales 22 nœuds » signifie une navigation confortable ponctuée de tractions fortes à absorber par l'angle de l'aile et la posture
+
+Pour le wingfoil, l'*écart* de rafales compte plus que le chiffre vedette. Un 16 nœuds réguliers est plus facile pour apprendre qu'un 12 rafales à 24. L'alizé d'Essaouira est comparativement régulier pour l'Atlantique — l'une des raisons pour lesquelles la baie est une si bonne salle de classe.
+
+Guide approximatif de session (rider adulte, confirmé par le moniteur chaque jour) :
+- **Débutants :** ~8–15 nœuds idéal pour les premiers vols
+- **Intermédiaires :** ~12–20 nœuds pour le travail de manœuvres
+- **Riders confirmés :** 18+ nœuds avec des ailes proportionnellement plus petites
+
+## 2. Direction du vent : par rapport à la côte d'Essaouira
+
+La direction se lit *par rapport à la plage*, pas comme un point cardinal abstrait :
+- **Les vents de travers** (soufflant le long de la plage) sont les plus amicaux pour apprendre : sorties faciles, dérive prévisible, retours simples
+- **Les vents de terre** (on-shore, poussant vers la plage) raccourcissent les bords, facilitent les sorties, rendent l'eau près du rivage plus hachée
+- **Les composantes side-shore/offshore** poussent vers le large : territoire avancé, jamais une météo de débutant
+
+L'alizé dominant d'Essaouira travaille généralement le long de et vers la côte dans des angles praticables — mais la direction exacte du matin décide quelle partie de la baie nos zones utilisent ce jour-là. Votre moniteur briefe cela avant votre mise à l'eau, à chaque session.
+
+## 3. La houle : la hauteur n'est que la moitié de l'histoire
+
+Les prévisions de houle donnent trois chiffres, tous importants :
+- **La hauteur :** la taille des vagues qui arrivent — petite (sous ~1 m) elle est favorable à l'apprentissage ; une houle plus grosse appartient aux journées surf d'abord
+- **La période :** les secondes entre séries de vagues. Période longue = houle de fond puissante et organisée ; période courte = clapot désorganisé
+- **La direction :** d'où voyage la houle détermine quelles plages s'activent et lesquelles restent abritées
+
+Pour des sessions de wingfoil dans la baie, une houle petite à modérée de longue période dans la bonne direction peut réellement *aider* la progression (faces lisses pour carver), tandis qu'un gros clapot de courte période appartient au surf ou aux journées de repos. C'est précisément l'arbitrage quotidien de nos moniteurs avec des [substitutions surf](@surf) quand les ailes restent sur la plage.
+
+## 4. Marée et rythme quotidien d'Essaouira
+
+Les marées déplacent l'endroit où se trouve l'eau peu profonde d'apprentissage dans la baie et la façon dont les courants courent le long de la plage. Combinées au rythme thermique — matins plus légers, alizé d'après-midi plus soutenu (voir notre [guide de l'été](@post:wingfoiling-essaouira-summer-june-august-trade-winds)) — la lecture pratique est :
+- **Matin :** vent plus léger, eau souvent plus propre → premiers vols des débutants, exercices de précision
+- **Après-midi :** plein alizé → bords en puissance, entraînement de manœuvres, technique par vent plus fort
+
+L'horaire de votre session dans nos [cours](@lessons) et [packages](@packages) est placé dans ce rythme par conception, pas par habitude horaire.
+
+## 5. Comment nos moniteurs transforment les prévisions en votre session
+
+Chaque matin, l'équipe vérifie ensemble vent, rafales, houle et marée, puis :
+1. Choisit la zone de la baie adaptée à votre niveau et au régime du jour
+2. Dimensionne votre aile, planche et foil **2027 Duotone & Eleveight** selon la fenêtre de prévision *réelle* de votre session
+3. Briefe direction, limites et priorités avant votre mise à l'eau
+4. Supervise avec des **casques radio talkie-walkie** et une **assistance quad de plage** (sans bateau de secours), prêt à ajuster taille d'aile ou zone si les conditions évoluent plus vite que prévu
+
+La prévision propose ; l'océan dispose ; le moniteur décide. Cette couche professionnelle est le véritable système de sécurité — une application seule ne vous met jamais à l'eau de façon responsable.
+
+## Questions fréquentes
+
+1. **Quelle application de prévisions utiliser ?** N'importe quelle application réputée affichant vent moyen, rafales, hauteur/période/direction de houle et marée ; puis confirmez avec votre moniteur sur la plage.
+2. **Quel vent faut-il en tant que débutant ?** Environ 8–15 nœuds de brise régulière est la zone idéale d'apprentissage ; nous redimensionnons les ailes selon le jour.
+3. **Les prévisions peuvent-elles être fausses ?** Oui — les journées atlantiques évoluent. C'est pourquoi existent les contrôles de zone du matin, la supervision radio et le redimensionnement.
+4. **Grosses houles prévues — mon cours de wingfoil est-il annulé ?** Pas nécessairement : nous pouvons changer de zone, basculer sur le surf, ou décaler l'horaire — votre moniteur proposera le meilleur plan pour votre niveau.
+
+> Planifiez vos journées comme un local : réservez des [cours](@lessons), voyez nos [packages](@packages) ou [écrivez-nous sur WhatsApp](wa:) et nous lirons ensemble les prévisions de la semaine.
+
+=== es ===
+slug: leer-previsiones-viento-oleaje-wingfoil-essaouira
+title: Cómo leer las previsiones de viento y oleaje para hacer wingfoil en Essaouira
+description: Aprende a leer las previsiones de viento y oleaje de Essaouira como un instructor: nudos y rachas, dirección del alisio, altura/periodo de oleaje, mareas y ritmos de mañana/tarde.
+category: Temporadas y spots
+image_alt: Instructor revisando las previsiones de viento antes de clases de wingfoil en Essaouira, Marruecos
+---
+Un «18 nudos» en una app no dice casi nada: ¿constante o con rachas a 25? ¿De lado o de frente? Lee cuatro capas: **velocidad + rachas** (el margen de racha importa más que el número principal; el alisio de Essaouira es relativamente constante), **dirección respecto a la costa** (de lado = ideal para aprender; hacia el mar = nivel avanzado), **oleaje** (altura, periodo y dirección: poco y largo ayuda a progresar; grande y corto es día de surf) y **marea + ritmo diario** (mañana suave para primeros vuelos, tarde con alisio completo).
+
+Cada mañana nuestros instructores **IWO/ISA/VDWS** convierten la previsión en zona, tallas de material **2027 Duotone y Eleveight** y supervisión con **cascos radio** y **quad de playa** (sin barco de rescate): la predicción orienta, el profesional decide.
+
+> Reserva [clases](@lessons), mira [paquetes](@packages) o [escríbenos por WhatsApp](wa:) y leemos la previsión de tu semana juntos.
+
+=== de ===
+slug: wind-und-duenungsvorhersagen-wingfoilen-essaouira-lesen
+title: Wind- und Dünungsvorhersagen fürs Wingfoilen in Essaouira richtig lesen
+description: Lerne, Wind- und Dünungsvorhersagen für Essaouira wie ein Lehrer zu lesen: Knoten und Böen, Passatrichtung, Dünungshöhe/-periode, Gezeiten, Morgen- vs. Nachmittag-Rhythmus.
+category: Jahreszeiten & Spots
+image_alt: Lehrer prüft Windvorhersagen vor Wingfoil-Stunden in Essaouira, Marokko
+---
+„18 Knoten" in einer App sagt fast nichts: konstant oder böig mit 25? Seiten- oder Landwind? Lies vier Ebenen: **Geschwindigkeit + Böen** (die Böenspanne zählt mehr als die Hauptzahl; Essaouiras Passat ist relativ stetig), **Richtung zur Küste** (seitenwind = ideal zum Lernen; ablandig = Profi-Level), **Dünung** (Höhe, Periode, Richtung: klein und lang hilft beim Fortschritt; groß und kurz ist Surftag) und **Gezeiten + Tagesrhythmus** (leichter Morgen für erste Flüge, voller Passat am Nachmittag).
+
+Jeden Morgen verwandeln unsere **IWO-/ISA-/VDWS-Lehrer** die Vorhersage in Zone, **2027 Duotone- & Eleveight-Materialgrößen** und Betreuung mit **Funkhelmen** und **Strand-Quad** (kein Rettungsboot): Die Vorhersage schlägt vor, der Profi entscheidet.
+
+> Buche [Kurse](@lessons), entdecke [Pakete](@packages) oder [schreib uns auf WhatsApp](wa:) – wir lesen die Woche gemeinsam.
+
+=== it ===
+slug: leggere-previsioni-vento-mareggiata-wingfoil-essaouira
+title: Come leggere le previsioni di vento e mareggiata per il wingfoil a Essaouira
+description: Impara a leggere le previsioni di vento e mareggiata di Essaouira come un istruttore: nodi e raffiche, direzione dell'aliseo, altezza/periodo dell'onda, maree e ritmi mattina/pomeriggio.
+category: Stagioni & Spot
+image_alt: Istruttore controlla le previsioni del vento prima delle lezioni di wingfoil a Essaouira, Marocco
+---
+Un «18 nodi» in un'app non dice quasi nulla: costante o con raffiche a 25? Di traverso o verso costa? Leggi quattro livelli: **velocità + raffiche** (l'ampiezza delle raffiche conta più del numero principale; l'aliseo di Essaouira è relativamente costante), **direzione rispetto alla costa** (di traverso = ideale per imparare; verso il largo = livello avanzato), **mareggiata** (altezza, periodo e direzione: piccola e lunga aiuta a progredire; grande e corta è giorno di surf) e **marea + ritmo giornaliero** (mattina leggera per i primi voli, aliseo pieno nel pomeriggio).
+
+Ogni mattina i nostri istruttori **IWO/ISA/VDWS** trasformano la previsione in zona, misure dell'attrezzatura **2027 Duotone ed Eleveight** e supervisione con **caschi radio** e **quad in spiaggia** (niente barca di salvataggio): la previsione propone, il professionista decide.
+
+> Prenota [lezioni](@lessons), esplora i [pacchetti](@packages) o [scrivici su WhatsApp](wa:) e leggiamo insieme le previsioni della tua settimana.
+
+=== nl ===
+slug: wind-en-deiningvoorspellingen-wingfoilen-essaouira-lezen
+title: Wind- en deiningvoorspellingen lezen voor wingfoilen in Essaouira
+description: Leer wind- en deiningvoorspellingen voor Essaouira lezen als een instructeur: knopen en vlagen, passaatrichting, deininghoogte/periode, getijden en ochtend- vs. middagritme.
+category: Seizoenen & Spots
+image_alt: Instructeur checkt windvoorspellingen vóór wingfoillessen in Essaouira, Marokko
+---
+„18 knopen" in een app zegt bijna niets: constant of uitschietend naar 25? Dwars of aanlandig? Lees vier lagen: **snelheid + vlagen** (de vlagenspreiding telt meer dan het hoofdgatal; de passaat in Essaouira is relatief constant), **richting ten opzichte van de kust** (dwars = ideaal om te leren; aflandig = gevorderdenniveau), **deining** (hoogte, periode en richting: klein en lang helpt vooruitgang; groot en kort is surfdag) en **getij + dagritme** (lichte ochtend voor eerste vluchten, volle passaat in de middag).
+
+Elke ochtend vertalen onze **IWO-/ISA-/VDWS-instructeurs** de voorspelling naar zone, **2027 Duotone- & Eleveight-materiaalmaten** en begeleiding met **radiohelmen** en **strandquad** (geen reddingsboot): de voorspelling stelt voor, de professional beslist.
+
+> Boek [lessen](@lessons), bekijk [pakketten](@packages) of [bericht ons via WhatsApp](wa:) en we lezen samen de voorspelling van je week.
+
+=== ja ===
+slug: read-wind-swell-forecasts-wingfoiling-essaouira
+title: エッサウィラでウイングフォイルの風と波の予報を読む方法
+description: インストラクターのようにエッサウィラの風と波の予報を読む方法。ノットと突風、貿易風の方向、波の高さ・周期、潮汐、午前と午後のリズム、安全マージン。
+category: シーズン＆スポット
+image_alt: モロッコ・エッサウィラでレッスン前に風の予報を確認するインストラクター
+---
+アプリの「18ノット」だけではほとんど分かりません。安定した18ノットか、25ノットまで吹く突風か。海岸に対して横風か、向かい風か。予報は4つの層で読みます。**風速＋突風**（突風の幅が中心の数字より重要で、エッサウィラの貿易風は比較的安定しています）、**海岸に対する風向**（横風は学習に最適、沖向きは上級者向け）、**うねり**（高さ・周期・方向。小さく長いほど上達を助け、大きく短周期ならサーフィンの日）、そして**潮汐＋一日のリズム**（軽風の午前は初飛行、午後は本格的な貿易風）です。
+
+毎朝、**IWO・ISA・VDWS公認インストラクター**が予報をゾーン選定、**2027年Duotone・Eleveight装備**のサイズ調整、**無線ヘルメット**とビーチバギーによる監督（レスキューボートなし）に落とし込みます。予報は提案し、プロが判断します。
+
+> [レッスン](@lessons)、[パッケージ](@packages)、または[WhatsApp](wa:)からご予約ください。今週の予報を一緒に読みましょう。
+
+=== zh-CN ===
+slug: read-wind-swell-forecasts-wingfoiling-essaouira
+title: 如何解读索维拉 Wingfoil 的风力与涌浪预报
+description: 像教练一样解读索维拉风力与涌浪预报：节数与阵风、信风方向、涌浪高度与周期、潮汐、上午与下午的节奏及安全余量。
+category: 季节与地点
+image_alt: 摩洛哥索维拉 Wingfoil 课程前查看风力预报的教练
+---
+应用里一个“18 节”本身几乎说明不了问题：是稳定的 18 节，还是阵风 25 节？横风还是迎岸风？预报要读四层：**风速加阵风**（阵风幅度比主数字更重要；索维拉信风相对稳定）、**相对海岸的风向**（横向风最利于学习，向海风属进阶）、**涌浪**（高度、周期与方向：小而长的涌浪利于进步，大而短周期则是冲浪日）、以及**潮汐与每日节奏**（上午风轻适合首飞，下午信风最强）。
+
+每天清晨，本校 **IWO/ISA/VDWS 持证教练**会将预报转化为区域选择、**2027 年 Duotone 与 Eleveight 装备**尺寸，以及配有**无线头盔**与沙滩四轮摩托（无救援船）的监督安排：预报提供建议，专业人士做出决定。
+
+> 预订[课程](@lessons)、查看[套餐](@packages)，或通过[WhatsApp](wa:)与我们一起解读本周预报。

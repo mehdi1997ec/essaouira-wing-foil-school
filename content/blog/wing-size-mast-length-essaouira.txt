@@ -1,0 +1,355 @@
+id: wing-size-mast-length-essaouira
+date: 2026-10-27
+image: assets/gallery/rental-wing.jpg
+
+=== en ===
+slug: wing-size-mast-length-essaouira
+title: What Wing Size and Mast Length to Use in Essaouira?
+description: Wing size by wind and weight, board volume, foil size and the ideal 75–85 cm mast length for Essaouira: a practical gear guide from our coaches.
+category: Gear
+image_alt: 2027 wing foil wings ready for rental on Essaouira beach, Morocco
+---
+Choosing the right gear makes the difference between a frustrating session and a great one. Here is the setup our coaches recommend for Essaouira's conditions, with our full 2027 Duotone and Eleveight quiver from 2.5 to 6.0 m².
+
+## Wing size: the quick rule
+
+Most riders in Essaouira use a **4.0 to 5.0 m² wing** in spring, autumn and morning sessions (14–20 knots), and a **3.0 to 4.0 m² wing** when the afternoon summer Alizés build to 20–30 knots.
+
+| Wind | Rider 60–75 kg | Rider 75–90 kg |
+|---|---|---|
+| 12–15 knots | 5.0–6.0 m² | 6.0 m² |
+| 15–20 knots | 4.5–5.0 m² | 5.0–5.5 m² |
+| 20–25 knots | 3.5–4.0 m² | 4.0–4.5 m² |
+| 25–30 knots | 3.0 m² | 3.5 m² |
+
+This is a starting point. Your foil size and your level also matter: a bigger foil lets you use a smaller wing, and beginners are usually more comfortable slightly underpowered than overpowered.
+
+## Board volume
+
+- **Learning:** a large, stable board with your body weight plus 40 to 60 litres
+- **Intermediate:** body weight plus 20 to 30 litres
+- **Advanced:** close to your body weight, or smaller for wave riding
+
+In our [lessons](@lessons), we start you on a high-volume board so you can kneel, stand and get used to the wing before introducing the foil.
+
+## Foil size
+
+Beginners progress fastest on a large, stable front wing (around 1,800 to 2,400 cm²) that lifts early and flies slowly. As you improve, a smaller, faster foil gives you more speed and control in Essaouira's chop and swell.
+
+## Mast length in Essaouira
+
+The main bay has a gentle sandy slope: after 50 to 100 metres from the shore, the water is deep enough for full-length masts. For everyday riding, a **75 to 85 cm mast** is the sweet spot. Beginners often start on a shorter mast (60 to 75 cm), which is more forgiving when the board breaches.
+
+> Watch the tide: at low tide, walk out a little further before you start foiling, and always ride in the zones shown during your spot briefing.
+
+## Rent the right setup
+
+All our [rental gear](@rental) is 2027 Duotone and Eleveight, and you can **swap wing size free of charge** when the wind changes during the day. Not sure what to take? [Ask us on WhatsApp](wa:) with your weight and level.
+
+=== fr ===
+slug: taille-aile-mat-wingfoil-essaouira
+title: Quelle taille d'aile et quelle longueur de mât à Essaouira ?
+description: Taille d'aile selon le vent et le poids, volume de planche, taille de foil et longueur de mât idéale de 75 à 85 cm à Essaouira : le guide matériel de nos moniteurs.
+category: Matériel
+image_alt: Ailes de wingfoil 2027 prêtes à la location sur la plage d'Essaouira, au Maroc
+---
+Choisir le bon matériel fait toute la différence entre une séance frustrante et une excellente séance. Voici la configuration que nos moniteurs recommandent pour les conditions d'Essaouira, avec notre gamme complète Duotone et Eleveight 2027, de 2,5 à 6,0 m².
+
+## Taille d'aile : la règle simple
+
+À Essaouira, la plupart des riders utilisent une **aile de 4,0 à 5,0 m²** au printemps, en automne et lors des séances du matin (14 à 20 nœuds), et une **aile de 3,0 à 4,0 m²** quand les alizés d'été de l'après-midi montent à 20 à 30 nœuds.
+
+| Vent | Rider de 60 à 75 kg | Rider de 75 à 90 kg |
+|---|---|---|
+| 12 à 15 nœuds | 5,0 à 6,0 m² | 6,0 m² |
+| 15 à 20 nœuds | 4,5 à 5,0 m² | 5,0 à 5,5 m² |
+| 20 à 25 nœuds | 3,5 à 4,0 m² | 4,0 à 4,5 m² |
+| 25 à 30 nœuds | 3,0 m² | 3,5 m² |
+
+C'est un point de départ. La taille de votre foil et votre niveau comptent aussi : un foil plus grand permet d'utiliser une aile plus petite, et les débutants sont généralement plus à l'aise un peu sous-toilés que surtoilés.
+
+## Volume de planche
+
+- **Apprentissage :** une grande planche stable, de votre poids plus 40 à 60 litres
+- **Intermédiaire :** votre poids plus 20 à 30 litres
+- **Confirmé :** proche de votre poids, voire moins pour les vagues
+
+Pendant nos [cours](@lessons), nous commençons sur une planche à gros volume pour que vous puissiez vous mettre à genoux, vous lever et apprivoiser l'aile avant de passer au foil.
+
+## Taille du foil
+
+Les débutants progressent le plus vite avec une grande aile avant stable (environ 1 800 à 2 400 cm²), qui décolle tôt et vole lentement. En progressant, un foil plus petit et plus rapide vous apporte vitesse et contrôle dans le clapot et la houle d'Essaouira.
+
+## Longueur de mât à Essaouira
+
+La baie principale descend en pente douce : après 50 à 100 mètres depuis le rivage, la profondeur suffit pour des mâts de taille standard. Au quotidien, un **mât de 75 à 85 cm** est idéal. Les débutants commencent souvent avec un mât plus court (60 à 75 cm), plus tolérant quand le foil sort de l'eau.
+
+> Surveillez la marée : à marée basse, avancez un peu plus loin avant de commencer à foiler, et naviguez toujours dans les zones indiquées lors du briefing.
+
+## Louez le bon matériel
+
+Tout notre [matériel de location](@rental) est en Duotone et Eleveight 2027, et vous pouvez **changer de taille d'aile gratuitement** quand le vent évolue dans la journée. Vous hésitez ? [Demandez-nous sur WhatsApp](wa:) en indiquant votre poids et votre niveau.
+
+=== es ===
+slug: talla-ala-mastil-wing-foil-essaouira
+title: ¿Qué talla de ala y qué largo de mástil usar en Essaouira?
+description: Talla de ala según el viento y el peso, volumen de tabla, tamaño del foil y largo de mástil ideal de 75 a 85 cm en Essaouira: guía práctica de material de nuestros instructores.
+category: Material
+image_alt: Alas de wing foil 2027 listas para alquilar en la playa de Essaouira, Marruecos
+---
+Elegir el material adecuado marca la diferencia entre una sesión frustrante y una sesión genial. Esta es la configuración que nuestros instructores recomiendan para las condiciones de Essaouira, con nuestra gama completa Duotone y Eleveight 2027, de 2,5 a 6,0 m².
+
+## Talla de ala: la regla rápida
+
+En Essaouira, la mayoría de los riders usa un **ala de 4,0 a 5,0 m²** en primavera, en otoño y en las sesiones de la mañana (14 a 20 nudos), y un **ala de 3,0 a 4,0 m²** cuando los alisios de las tardes de verano suben a 20–30 nudos.
+
+| Viento | Rider de 60 a 75 kg | Rider de 75 a 90 kg |
+|---|---|---|
+| 12 a 15 nudos | 5,0 a 6,0 m² | 6,0 m² |
+| 15 a 20 nudos | 4,5 a 5,0 m² | 5,0 a 5,5 m² |
+| 20 a 25 nudos | 3,5 a 4,0 m² | 4,0 a 4,5 m² |
+| 25 a 30 nudos | 3,0 m² | 3,5 m² |
+
+Es un punto de partida. El tamaño de tu foil y tu nivel también cuentan: un foil más grande permite usar un ala más pequeña, y los principiantes suelen sentirse más cómodos con algo menos de potencia que con demasiada.
+
+## Volumen de la tabla
+
+- **Aprendizaje:** una tabla grande y estable, con tu peso más 40 a 60 litros
+- **Intermedio:** tu peso más 20 a 30 litros
+- **Avanzado:** cerca de tu peso, o menos para navegar olas
+
+En nuestras [clases](@lessons) empezamos con una tabla de mucho volumen para que puedas arrodillarte, ponerte de pie y acostumbrarte al ala antes de pasar al foil.
+
+## Tamaño del foil
+
+Los principiantes progresan más rápido con un ala delantera grande y estable (de unos 1.800 a 2.400 cm²), que despega pronto y vuela despacio. A medida que mejoras, un foil más pequeño y rápido te da más velocidad y control en el chop y el mar de fondo de Essaouira.
+
+## Largo del mástil en Essaouira
+
+La bahía principal tiene una suave pendiente de arena: a 50–100 metros de la orilla ya hay profundidad suficiente para mástiles de tamaño completo. Para navegar a diario, un **mástil de 75 a 85 cm** es lo ideal. Los principiantes suelen empezar con un mástil más corto (60 a 75 cm), que perdona más cuando el foil sale del agua.
+
+> Atención a la marea: con marea baja, adéntrate un poco más antes de empezar a volar y navega siempre en las zonas indicadas durante la explicación del spot.
+
+## Alquila el material adecuado
+
+Todo nuestro [material de alquiler](@rental) es Duotone y Eleveight 2027, y puedes **cambiar de talla de ala sin coste** cuando el viento cambia a lo largo del día. ¿Dudas sobre qué elegir? [Pregúntanos por WhatsApp](wa:) indicando tu peso y tu nivel.
+
+=== de ===
+slug: wing-groesse-mastlaenge-essaouira
+title: Welche Wing-Größe und Mastlänge in Essaouira?
+description: Wing-Größe nach Wind und Gewicht, Boardvolumen, Foilgröße und die ideale Mastlänge von 75–85 cm für Essaouira: ein praktischer Materialratgeber unserer Lehrer.
+category: Material
+image_alt: Wingfoil-Wings von 2027, bereit zum Verleih am Strand von Essaouira, Marokko
+---
+Das richtige Material entscheidet darüber, ob eine Session frustrierend oder großartig wird. Hier ist das Setup, das unsere Lehrer für die Bedingungen in Essaouira empfehlen – mit unserer kompletten Duotone- und Eleveight-Flotte von 2027 von 2,5 bis 6,0 m².
+
+## Wing-Größe: die Faustregel
+
+Die meisten Rider in Essaouira fahren im Frühling, im Herbst und in den Morgensessions (14–20 Knoten) einen **Wing mit 4,0 bis 5,0 m²** und einen **Wing mit 3,0 bis 4,0 m²**, wenn der sommerliche Nachmittagspassat auf 20–30 Knoten auffrischt.
+
+| Wind | Rider 60–75 kg | Rider 75–90 kg |
+|---|---|---|
+| 12–15 Knoten | 5,0–6,0 m² | 6,0 m² |
+| 15–20 Knoten | 4,5–5,0 m² | 5,0–5,5 m² |
+| 20–25 Knoten | 3,5–4,0 m² | 4,0–4,5 m² |
+| 25–30 Knoten | 3,0 m² | 3,5 m² |
+
+Das ist ein Ausgangspunkt. Auch deine Foilgröße und dein Level spielen eine Rolle: Mit einem größeren Foil kommst du mit einem kleineren Wing aus, und Anfänger fühlen sich meist etwas untermotorisiert wohler als übermotorisiert.
+
+## Boardvolumen
+
+- **Lernen:** ein großes, stabiles Board mit deinem Körpergewicht plus 40 bis 60 Liter
+- **Mittelstufe:** Körpergewicht plus 20 bis 30 Liter
+- **Fortgeschrittene:** nahe an deinem Körpergewicht oder kleiner für die Welle
+
+In unseren [Kursen](@lessons) startest du auf einem Board mit viel Volumen, damit du knien, aufstehen und dich an den Wing gewöhnen kannst, bevor das Foil dazukommt.
+
+## Foilgröße
+
+Anfänger machen die schnellsten Fortschritte mit einem großen, stabilen Frontflügel (etwa 1.800 bis 2.400 cm²), der früh abhebt und langsam fliegt. Mit wachsendem Können bringt dir ein kleineres, schnelleres Foil mehr Geschwindigkeit und Kontrolle im Kabbelwasser und in der Dünung von Essaouira.
+
+## Mastlänge in Essaouira
+
+Die Hauptbucht fällt sanft und sandig ab: Nach 50 bis 100 Metern vom Ufer ist das Wasser tief genug für Masten in voller Länge. Für das tägliche Fahren ist ein **Mast von 75 bis 85 cm** ideal. Anfänger starten oft mit einem kürzeren Mast (60 bis 75 cm), der verzeihender ist, wenn das Foil aus dem Wasser kommt.
+
+> Achte auf die Gezeiten: Geh bei Ebbe etwas weiter hinaus, bevor du zu foilen beginnst, und fahre immer in den Zonen, die dir beim Spot-Briefing gezeigt wurden.
+
+## Miete das passende Setup
+
+Unser gesamtes [Verleihmaterial](@rental) stammt von Duotone und Eleveight (Modelljahr 2027), und du kannst die **Wing-Größe kostenlos wechseln**, wenn sich der Wind im Laufe des Tages ändert. Du bist unsicher? [Frag uns per WhatsApp](wa:) und nenne uns dein Gewicht und dein Level.
+
+=== it ===
+slug: misura-ala-albero-wing-foil-essaouira
+title: Quale misura d'ala e lunghezza dell'albero usare a Essaouira?
+description: Misura dell'ala in base a vento e peso, volume della tavola, dimensione del foil e lunghezza ideale dell'albero di 75–85 cm a Essaouira: la guida pratica dei nostri istruttori.
+category: Attrezzatura
+image_alt: Ali da wing foil 2027 pronte per il noleggio sulla spiaggia di Essaouira, in Marocco
+---
+Scegliere l'attrezzatura giusta fa la differenza tra una sessione frustrante e una sessione fantastica. Ecco la configurazione che i nostri istruttori consigliano per le condizioni di Essaouira, con la nostra gamma completa Duotone ed Eleveight 2027, da 2,5 a 6,0 m².
+
+## Misura dell'ala: la regola rapida
+
+A Essaouira la maggior parte dei rider usa un'**ala da 4,0 a 5,0 m²** in primavera, in autunno e nelle sessioni del mattino (14–20 nodi), e un'**ala da 3,0 a 4,0 m²** quando gli alisei dei pomeriggi estivi salgono a 20–30 nodi.
+
+| Vento | Rider 60–75 kg | Rider 75–90 kg |
+|---|---|---|
+| 12–15 nodi | 5,0–6,0 m² | 6,0 m² |
+| 15–20 nodi | 4,5–5,0 m² | 5,0–5,5 m² |
+| 20–25 nodi | 3,5–4,0 m² | 4,0–4,5 m² |
+| 25–30 nodi | 3,0 m² | 3,5 m² |
+
+È un punto di partenza. Contano anche la misura del foil e il tuo livello: un foil più grande permette di usare un'ala più piccola, e i principianti di solito si trovano meglio leggermente sottoinvelati che troppo carichi.
+
+## Volume della tavola
+
+- **Apprendimento:** una tavola grande e stabile, pari al tuo peso più 40-60 litri
+- **Intermedio:** il tuo peso più 20-30 litri
+- **Avanzato:** vicino al tuo peso, o anche meno per le onde
+
+Nelle nostre [lezioni](@lessons) partiamo da una tavola molto voluminosa, così puoi inginocchiarti, alzarti e prendere confidenza con l'ala prima di passare al foil.
+
+## Dimensione del foil
+
+I principianti progrediscono più velocemente con un'ala anteriore grande e stabile (circa 1.800-2.400 cm²), che decolla presto e vola lentamente. Man mano che migliori, un foil più piccolo e veloce ti offre più velocità e controllo nel chop e nell'onda lunga di Essaouira.
+
+## Lunghezza dell'albero a Essaouira
+
+La baia principale ha un fondale sabbioso in leggera pendenza: dopo 50-100 metri dalla riva l'acqua è abbastanza profonda per alberi di lunghezza standard. Per uscire tutti i giorni, l'ideale è un **albero da 75 a 85 cm**. I principianti spesso iniziano con un albero più corto (60-75 cm), più tollerante quando il foil esce dall'acqua.
+
+> Occhio alla marea: con la bassa marea, allontanati un po' di più prima di iniziare a volare e naviga sempre nelle zone indicate durante il briefing sullo spot.
+
+## Noleggia l'attrezzatura giusta
+
+Tutta la nostra [attrezzatura a noleggio](@rental) è Duotone ed Eleveight 2027 e puoi **cambiare misura dell'ala gratuitamente** quando il vento cambia durante la giornata. Non sai cosa scegliere? [Chiedici su WhatsApp](wa:) indicando il tuo peso e il tuo livello.
+
+=== nl ===
+slug: wingmaat-mastlengte-essaouira
+title: Welke wingmaat en mastlengte gebruik je in Essaouira?
+description: Wingmaat per wind en gewicht, boardvolume, foilmaat en de ideale mastlengte van 75–85 cm in Essaouira: een praktische materiaalgids van onze instructeurs.
+category: Materiaal
+image_alt: Wingfoilwings van 2027, klaar voor verhuur op het strand van Essaouira, Marokko
+---
+Het juiste materiaal maakt het verschil tussen een frustrerende en een geweldige sessie. Dit is de set-up die onze instructeurs aanraden voor de omstandigheden in Essaouira, met ons complete Duotone- en Eleveight-assortiment van 2027, van 2,5 tot 6,0 m².
+
+## Wingmaat: de vuistregel
+
+De meeste riders in Essaouira gebruiken in de lente, de herfst en tijdens ochtendsessies (14–20 knopen) een **wing van 4,0 tot 5,0 m²**, en een **wing van 3,0 tot 4,0 m²** wanneer de zomerpassaat in de middag aantrekt tot 20–30 knopen.
+
+| Wind | Rider 60–75 kg | Rider 75–90 kg |
+|---|---|---|
+| 12–15 knopen | 5,0–6,0 m² | 6,0 m² |
+| 15–20 knopen | 4,5–5,0 m² | 5,0–5,5 m² |
+| 20–25 knopen | 3,5–4,0 m² | 4,0–4,5 m² |
+| 25–30 knopen | 3,0 m² | 3,5 m² |
+
+Dit is een uitgangspunt. Ook je foilmaat en je niveau spelen mee: met een grotere foil kun je een kleinere wing gebruiken, en beginners voelen zich meestal prettiger met iets te weinig dan met te veel vermogen.
+
+## Boardvolume
+
+- **Leren:** een groot, stabiel board met je lichaamsgewicht plus 40 tot 60 liter
+- **Gemiddeld:** lichaamsgewicht plus 20 tot 30 liter
+- **Gevorderd:** dicht bij je lichaamsgewicht, of kleiner voor golfrijden
+
+Tijdens onze [lessen](@lessons) begin je op een board met veel volume, zodat je kunt knielen, opstaan en aan de wing kunt wennen voordat de foil erbij komt.
+
+## Foilmaat
+
+Beginners gaan het snelst vooruit met een grote, stabiele voorvleugel (ongeveer 1.800 tot 2.400 cm²) die vroeg loskomt en langzaam vliegt. Naarmate je beter wordt, geeft een kleinere, snellere foil je meer snelheid en controle in de chop en deining van Essaouira.
+
+## Mastlengte in Essaouira
+
+De hoofdbaai heeft een flauw aflopende zandbodem: na 50 tot 100 meter vanaf de kust is het water diep genoeg voor masten van volledige lengte. Voor dagelijks varen is een **mast van 75 tot 85 cm** ideaal. Beginners starten vaak met een kortere mast (60 tot 75 cm), die vergevingsgezinder is wanneer de foil uit het water komt.
+
+> Let op het tij: loop bij laagwater wat verder het water in voordat je begint te foilen, en vaar altijd in de zones die tijdens de spotbriefing zijn aangegeven.
+
+## Huur de juiste set-up
+
+Al ons [huurmateriaal](@rental) is van Duotone en Eleveight uit 2027, en je kunt **gratis van wingmaat wisselen** wanneer de wind in de loop van de dag verandert. Twijfel je? [Vraag het ons via WhatsApp](wa:) en vermeld je gewicht en niveau.
+
+=== ja ===
+slug: wing-size-mast-length-essaouira
+title: エッサウィラで使うべきウイングサイズとマストの長さは？
+description: 風速と体重に合わせたウイングサイズ、ボードの浮力、フォイルのサイズ、エッサウィラに最適な75〜85cmのマスト長。インストラクターによる実践的なギアガイドです。
+category: ギア
+image_alt: モロッコ・エッサウィラのビーチでレンタル用に準備された2027年モデルのウイング
+---
+適切なギア選びは、もどかしいセッションになるか最高のセッションになるかを大きく左右します。ここでは、2.5〜6.0㎡をそろえた2027年モデルのDuotone・Eleveightのラインナップをもとに、当校のインストラクターがエッサウィラのコンディションにおすすめするセッティングをご紹介します。
+
+## ウイングサイズ：簡単な目安
+
+エッサウィラでは、春・秋や午前中のセッション（14〜20ノット）では**4.0〜5.0㎡のウイング**、夏の午後にアリゼが20〜30ノットまで強まるときは**3.0〜4.0㎡のウイング**を使うライダーがほとんどです。
+
+| 風速 | 体重60〜75kg | 体重75〜90kg |
+|---|---|---|
+| 12〜15ノット | 5.0〜6.0㎡ | 6.0㎡ |
+| 15〜20ノット | 4.5〜5.0㎡ | 5.0〜5.5㎡ |
+| 20〜25ノット | 3.5〜4.0㎡ | 4.0〜4.5㎡ |
+| 25〜30ノット | 3.0㎡ | 3.5㎡ |
+
+これはあくまで目安です。フォイルのサイズやレベルも影響します。大きなフォイルなら小さめのウイングでも乗ることができ、初心者はパワー過多よりも少しパワー不足のほうが快適に感じることが多いです。
+
+## ボードの浮力
+
+- **練習段階：**体重＋40〜60リットルの大きく安定したボード
+- **中級者：**体重＋20〜30リットル
+- **上級者：**体重に近い浮力、ウェーブ用ならさらに小さめ
+
+当校の[レッスン](@lessons)では、まず浮力の大きいボードを使い、膝立ちや立ち上がり、ウイングの扱いに慣れてからフォイルに移ります。
+
+## フォイルのサイズ
+
+初心者は、早く浮き上がってゆっくり飛ぶ、大きく安定したフロントウイング（約1,800〜2,400㎠）を使うと最も早く上達します。上達するにつれて、小さく速いフォイルに替えると、エッサウィラのチョップやうねりの中でもスピードとコントロール性が高まります。
+
+## エッサウィラでのマストの長さ
+
+メインの湾は砂地がなだらかに深くなっており、岸から50〜100メートル進めば、標準的な長さのマストでも十分な水深があります。普段のライディングには**75〜85cmのマスト**が最適です。初心者は、フォイルが水面から飛び出したときにも扱いやすい短めのマスト（60〜75cm）から始めることが多いです。
+
+> 潮の満ち引きに注意：干潮時は少し沖まで歩いてからフォイリングを始め、必ずブリーフィングで示されたエリア内で乗りましょう。
+
+## 最適なセットをレンタル
+
+当校の[レンタルギア](@rental)はすべて2027年モデルのDuotoneとEleveightで、1日のうちに風が変わったら**ウイングサイズを無料で交換**できます。どれを選べばよいか迷ったら、体重とレベルを添えて[WhatsAppでお問い合わせください](wa:)。
+
+=== zh-CN ===
+slug: wing-size-mast-length-essaouira
+title: 在索维拉应该用多大的风翼和多长的桅杆？
+description: 根据风速和体重选择风翼尺寸、板子浮力、水翼大小，以及索维拉理想的 75–85 厘米桅杆长度：来自我们教练的实用装备指南。
+category: 装备
+image_alt: 摩洛哥索维拉海滩上准备出租的 2027 款 Wing Foil 风翼
+---
+选对装备，决定了一节课是令人沮丧还是精彩无比。以下是我们的教练针对索维拉条件推荐的装备配置，我们提供 2.5 至 6.0 平方米全尺寸的 2027 款 Duotone 和 Eleveight 装备。
+
+## 风翼尺寸：简单法则
+
+在索维拉，大多数玩家在春季、秋季和上午时段（14–20 节）使用 **4.0 至 5.0 平方米的风翼**；当夏季午后信风增强到 20–30 节时，则使用 **3.0 至 4.0 平方米的风翼**。
+
+| 风速 | 体重 60–75 公斤 | 体重 75–90 公斤 |
+|---|---|---|
+| 12–15 节 | 5.0–6.0 平方米 | 6.0 平方米 |
+| 15–20 节 | 4.5–5.0 平方米 | 5.0–5.5 平方米 |
+| 20–25 节 | 3.5–4.0 平方米 | 4.0–4.5 平方米 |
+| 25–30 节 | 3.0 平方米 | 3.5 平方米 |
+
+以上仅供参考。水翼尺寸和您的水平同样重要：水翼越大，可以使用的风翼越小；初学者通常觉得动力稍弱比动力过强更舒适。
+
+## 板子浮力
+
+- **学习阶段：**体积较大、稳定的板子，浮力为体重加 40 至 60 升
+- **中级：**体重加 20 至 30 升
+- **高级：**接近体重，乘浪时可以更小
+
+在我们的[课程](@lessons)中，您会先使用大浮力板，练习跪姿、站立和操控风翼，然后再过渡到水翼。
+
+## 水翼尺寸
+
+初学者使用大而稳定的前翼（约 1800 至 2400 平方厘米）进步最快，这种前翼起飞早、飞行速度慢。随着水平提高，更小、更快的水翼能让您在索维拉的碎浪和涌浪中获得更高的速度和更好的控制。
+
+## 索维拉的桅杆长度
+
+主海湾是坡度平缓的沙质海底：离岸 50 至 100 米后，水深即可满足标准长度桅杆的需要。日常滑行中，**75 至 85 厘米的桅杆**最为理想。初学者通常从较短的桅杆（60 至 75 厘米）开始，水翼出水时更容易控制。
+
+> 注意潮汐：退潮时，请先往外多走一段再开始起飞，并始终在场地讲解中指定的区域内滑行。
+
+## 租用合适的装备
+
+我们所有的[租赁装备](@rental)均为 2027 款 Duotone 和 Eleveight，一天中风况变化时，您可以**免费更换风翼尺寸**。不确定该选哪款？请[通过 WhatsApp 咨询我们](wa:)，并告诉我们您的体重和水平。

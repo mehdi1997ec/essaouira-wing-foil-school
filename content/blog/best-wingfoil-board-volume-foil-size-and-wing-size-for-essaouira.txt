@@ -1,0 +1,197 @@
+id: best-wingfoil-board-volume-foil-size-and-wing-size-for-essaouira
+date: 2026-12-17
+image: assets/gallery/wingfoil-03.jpg
+
+=== en ===
+slug: wingfoil-board-volume-foil-size-wing-size-essaouira
+title: Best Wingfoil Board Volume, Foil Size and Wing Size for Essaouira's Winds (Guide by Weight)
+description: Practical wing size, board volume and foil size guide for wingfoiling in Essaouira by rider weight and wind strength (trade winds, morning vs afternoon), with 2027 Duotone & Eleveight examples and instructor sizing at our school.
+category: Rental & Gear
+image_alt: Rider choosing the right wing size for Essaouira trade winds, Morocco
+---
+"Which wing size should I ride today?" is the most practical question in wingfoiling — and in Essaouira the answer changes between breakfast and mid-afternoon, when the trade wind typically builds. This guide gives you the weight-and-wind sizing logic our instructors use daily with **2027 Duotone & Eleveight** equipment, so you can arrive already understanding your setup — or simply arrive and let us size everything for you from [lessons](@lessons) or [rental](@rental).
+
+> **In short:** Heavier rider or lighter wind = bigger wing and more board volume. Strong afternoon trade wind = smaller wing. Beginners need volume and a forgiving foil above all. Your instructor confirms final sizes on the beach every session.
+
+## 1. Wing size by wind strength and rider weight
+
+As a starting framework (mid-weight rider, ~70 kg):
+- **Light wind (8–12 knots):** larger wing, roughly **5.0–6.0 m²** — enough surface to generate lift and get the foil moving
+- **Moderate wind (12–18 knots):** mid-size wing, roughly **4.0–5.0 m²** — Essaouira's most common learning window
+- **Strong wind (18–25+ knots):** compact wing, roughly **3.0–4.0 m²** — controlled power in afternoon trade-wind peaks
+
+Adjust by body weight: a 55 kg rider sizes down roughly half a square metre in each band; an 85–90 kg rider sizes up similarly. Our instructors fine-tune daily — two people of the same weight can feel a wing very differently depending on technique.
+
+## 2. Board volume: the beginner's best friend
+
+Board volume (in litres) is mostly about *forgiveness*:
+- **Beginners:** volume roughly **body weight + 10–20 litres** (e.g., a 70 kg beginner on an 80–90 L board) — generous flotation means more standing time and less swimming, which is exactly what learning needs
+- **Intermediates:** around body weight to +10 L once standing is automatic — quicker to lift onto the foil, more responsive
+- **Advanced:** at or below body weight — short, light, agile boards for carving and jumping-minded riders
+
+Heavier riders need proportionally more volume; lighter riders (including teens) progress happily on smaller, lighter boards. At our school, boards are matched to you at handover — you never guess.
+
+## 3. Foil size: front wing span and aspect
+
+- **Beginner foils:** larger, wider front wings with a gentle lift profile — they fly at low speed and forgive weight-placement errors
+- **Intermediate foils:** medium span with more glide — better pumping and upwind efficiency, still forgiving
+- **Advanced foils:** higher-aspect, narrower wings — fast and efficient, but less forgiving; reserved for confirmed riders
+
+Mast length follows a similar logic: shorter masts are more stable for learning; longer masts give smoother flight in chop and better carving angles once basics are solid.
+
+## 4. Essaouira's daily wind pattern — and how we size for it
+
+A typical Essaouira day often runs: lighter, gentler wind in the morning (ideal for beginners' first flights and manoeuvre drills), building trade wind in the afternoon (ideal for powered runs and stronger-wind technique). Our instructors read the forecast each morning and set your wing, board and foil accordingly — sometimes resizing between morning and afternoon sessions. This daily optimisation is one of the strongest arguments for [renting in Essaouira](@rental) rather than travelling with a fixed quiver.
+
+## 5. Worked examples by weight
+
+- **55 kg teen/intermediate:** light wind wing ~4.5–5.0 m²; moderate ~3.5–4.0 m²; board ~55–65 L for learning
+- **70 kg adult beginner:** light wind ~5.5–6.0 m²; moderate ~4.5–5.0 m²; board ~80–90 L
+- **85 kg adult intermediate:** light wind ~6.0 m²+; moderate ~5.0–5.5 m²; strong ~4.0–4.5 m²; board ~85–95 L
+
+These are starting frameworks our instructors adjust live — your first ten minutes on the water tell us more than any chart.
+
+## Frequently asked questions
+
+1. **Can you size everything for me in Essaouira?** Yes — tell us your weight and level on [WhatsApp](wa:) and we prepare your 2027 Duotone & Eleveight set for each session.
+2. **One wing size for a whole week?** Essaouira's wind variation usually argues for two sizes across a week; rental swaps make this easy.
+3. **Do bigger boards really help beginners?** Yes — flotation and stability at low speed are the single biggest learning accelerators in a first session.
+4. **Mast length: longer always better?** Not for learning — shorter, stable setups teach faster; we progress length as skills grow.
+
+> Ride the right size every day in Essaouira: book [lessons](@lessons), check [rental](@rental), or [message us on WhatsApp](wa:) with your weight and dates.
+
+=== fr ===
+slug: volume-planche-taille-foil-aile-wingfoil-essaouira
+title: Volume de planche, taille de foil et d'aile pour le wingfoil à Essaouira (guide par poids)
+description: Guide pratique des tailles d'aile, volumes de planche et foils pour le wingfoil à Essaouira selon le poids et la force du vent (alizés, matin vs après-midi), exemples 2027 Duotone & Eleveight.
+category: Location & Matériel
+image_alt: Rider choisissant la bonne taille d'aile pour les alizés d'Essaouira, au Maroc
+---
+*« Quelle taille d'aile dois-je utiliser aujourd'hui ? »* est la question la plus pratique du wingfoil — et à Essaouira, la réponse change entre le petit-déjeuner et le milieu d'après-midi, quand l'alizé monte généralement en puissance. Ce guide présente la logique de dimensionnement poids/vent que nos moniteurs appliquent chaque jour avec le matériel **2027 Duotone & Eleveight**, pour arriver en comprenant déjà votre configuration — ou simplement arriver et nous laisser tout préparer, en [cours](@lessons) comme en [location](@rental).
+
+> **En bref :** Rider plus lourd ou vent plus léger = plus grande aile et plus de volume. Alizé d'après-midi soutenu = aile plus petite. Les débutants ont surtout besoin de volume et d'un foil tolérant. Votre moniteur confirme les tailles finales sur la plage à chaque session.
+
+## 1. Taille d'aile selon la force du vent et le poids
+
+Cadre de départ (rider de poids moyen, ~70 kg) :
+- **Vent léger (8–12 nœuds) :** grande aile, environ **5,0–6,0 m²** — assez de surface pour générer la portance et mettre le foil en mouvement
+- **Vent modéré (12–18 nœuds) :** aile médiane, environ **4,0–5,0 m²** — la fenêtre d'apprentissage la plus fréquente à Essaouira
+- **Vent soutenu (18–25+ nœuds) :** aile compacte, environ **3,0–4,0 m²** — puissance contrôlée au pic des alizés d'après-midi
+
+Ajustez selon le poids : un rider de 55 kg descend d'environ un demi-mètre carré dans chaque bande ; un rider de 85–90 kg monte de façon similaire. Nos moniteurs affinent quotidiennement — deux personnes du même poids peuvent ressentir une aile très différemment selon la technique.
+
+## 2. Volume de planche : le meilleur allié du débutant
+
+Le volume de planche (en litres) concerne surtout la *tolérance* :
+- **Débutants :** volume environ **poids du corps + 10 à 20 litres** (par exemple un débutant de 70 kg sur une planche de 80–90 L) — une flottaison généreuse signifie plus de temps debout et moins de nage, exactement ce qu'exige l'apprentissage
+- **Intermédiaires :** autour du poids du corps à +10 L une fois la station debout devenue automatique — décollage plus rapide sur le foil, plus de réactivité
+- **Avancés :** à poids égal ou en dessous — planches courtes, légères et agiles pour les riders orientés carve et sauts
+
+Les riders plus lourds ont besoin de proportionnellement plus de volume ; les riders légers (y compris les ados) progressent joyeusement sur des planches plus petites et légères. Dans notre école, les planches sont adaptées à votre personne lors de la remise — vous n'avez jamais à deviner.
+
+## 3. Taille du foil : envergure et allongement de l'aile avant
+
+- **Foils débutant :** ailes avant plus grandes et larges au profil de portance doux — ils volent à basse vitesse et pardonnent les erreurs de placement du poids
+- **Foils intermédiaires :** envergure médiane avec plus de glisse — meilleur pompage et meilleure remontée au vent, toujours tolérants
+- **Foils avancés :** ailes plus étroites à fort allongement — rapides et efficaces, mais moins tolérants ; réservés aux riders confirmés
+
+La longueur du mât suit une logique similaire : des mâts plus courts sont plus stables pour apprendre ; des mâts plus longs donnent un vol plus fluide dans le clapot et de meilleurs angles de carve une fois les bases solides.
+
+## 4. Le régime de vent quotidien d'Essaouira — et notre dimensionnement
+
+Une journée type à Essaouira se déroule souvent ainsi : vent plus léger et doux le matin (idéal pour les premiers vols des débutants et les exercices de manœuvres), alizé qui monte l'après-midi (idéal pour les bords en puissance et la technique par vent plus fort). Nos moniteurs lisent les prévisions chaque matin et règlent votre aile, votre planche et votre foil en conséquence — parfois en redimensionnant entre la session du matin et celle de l'après-midi. Cette optimisation quotidienne est l'un des arguments les plus forts pour [louer à Essaouira](@rental) plutôt que voyager avec un ensemble fixe.
+
+## 5. Exemples concrets par poids
+
+- **Ado/intermédiaire de 55 kg :** vent léger ~4,5–5,0 m² ; modéré ~3,5–4,0 m² ; planche ~55–65 L pour apprendre
+- **Adulte débutant de 70 kg :** vent léger ~5,5–6,0 m² ; modéré ~4,5–5,0 m² ; planche ~80–90 L
+- **Adulte intermédiaire de 85 kg :** vent léger ~6,0 m² et plus ; modéré ~5,0–5,5 m² ; soutenu ~4,0–4,5 m² ; planche ~85–95 L
+
+Ce sont des cadres de départ que nos moniteurs ajustent en direct — vos dix premières minutes sur l'eau nous en disent plus que n'importe quel tableau.
+
+## Questions fréquentes
+
+1. **Pouvez-vous tout dimensionner pour moi à Essaouira ?** Oui — indiquez-nous votre poids et votre niveau sur [WhatsApp](wa:) et nous préparons votre ensemble 2027 Duotone & Eleveight pour chaque session.
+2. **Une seule taille d'aile pour toute la semaine ?** La variation de vent à Essaouira plaide généralement pour deux tailles sur une semaine ; les échanges en location facilitent cela.
+3. **Les planches plus grandes aident-elles vraiment les débutants ?** Oui — la flottaison et la stabilité à basse vitesse sont le plus grand accélérateur d'apprentissage d'une première session.
+4. **Longueur de mât : plus long toujours mieux ?** Pas pour apprendre — des configurations courtes et stables enseignent plus vite ; nous allongeons à mesure que les compétences grandissent.
+
+> Naviguez toujours à la bonne taille à Essaouira : réservez des [cours](@lessons), consultez la [location](@rental), ou [écrivez-nous sur WhatsApp](wa:) avec votre poids et vos dates.
+
+=== es ===
+slug: volumen-tabla-tamano-foil-ala-wingfoil-essaouira
+title: Volumen de tabla, tamaño de foil y de ala para hacer wingfoil en Essaouira (guía por peso)
+description: Guía práctica de tamaños de ala, volumen de tabla y foil para wingfoil en Essaouira por peso y fuerza del viento (alisios, mañana vs tarde), ejemplos 2027 Duotone y Eleveight.
+category: Alquiler y material
+image_alt: Rider eligiendo el tamaño de ala adecuado para los alisios de Essaouira, Marruecos
+---
+Rider más pesado o viento más flojo = ala más grande y más volumen de tabla; alisio fuerte de tarde = ala compacta. Marco para ~70 kg: viento flojo (8–12 nudos) **5,0–6,0 m²**; moderado (12–18) **4,0–5,0 m²**; fuerte (18–25+) **3,0–4,0 m²**. Principiantes: volumen ≈ **peso + 10–20 L** para flotar con estabilidad; intermedios ≈ peso a +10 L.
+
+En Essaouira el viento suele ser flojo por la mañana y sube por la tarde: nuestro equipo ajusta ala, tabla y foil cada día (a veces entre mañana y tarde) con material **2027 Duotone y Eleveight** en [clases](@lessons) y [alquiler](@rental).
+
+> Indícanos tu peso y nivel por [WhatsApp](wa:) y preparamos tu set ideal.
+
+=== de ===
+slug: wingfoil-board-foil-wing-groessen-essaouira
+title: Boardvolumen, Foilgröße und Winggröße für Wingfoilen in Essaouira (Guide nach Gewicht)
+description: Praktischer Guide zu Wing-Größe, Boardvolumen und Foil für Wingfoilen in Essaouira nach Gewicht und Windstärke (Passat, Morgen vs. Nachmittag), Beispiele mit 2027 Duotone & Eleveight.
+category: Verleih & Material
+image_alt: Rider wählt die richtige Wing-Größe für den Passat in Essaouira, Marokko
+---
+Schwererer Rider oder leichterer Wind = größerer Wing und mehr Boardvolumen; starker Passat am Nachmittag = kompakter Wing. Rahmen für ~70 kg: leichter Wind (8–12 kn) **5,0–6,0 m²**; moderat (12–18) **4,0–5,0 m²**; stark (18–25+) **3,0–4,0 m²**. Anfänger: Volumen ≈ **Körpergewicht + 10–20 L** für stabile Flotation; Fortgeschrittene ≈ Gewicht bis +10 L.
+
+In Essaouira ist der Wind morgens oft leichter und baut nachmittags auf: Unser Team stellt Wing, Board und Foil täglich (manchmal zwischen Morgen- und Nachmittagssession) mit **2027 Duotone- & Eleveight-Material** in [Kursen](@lessons) und im [Verleih](@rental) passend ein.
+
+> Teile uns dein Gewicht und Level per [WhatsApp](wa:) mit – wir bereiten dein Setup vor.
+
+=== it ===
+slug: volume-tavola-misura-foil-ala-wingfoil-essaouira
+title: Volume della tavola, misura del foil e dell'ala per il wingfoil a Essaouira (guida per peso)
+description: Guida pratica a misura dell'ala, volume della tavola e foil per il wingfoil a Essaouira in base a peso e forza del vento (alisei, mattina vs pomeriggio), esempi 2027 Duotone ed Eleveight.
+category: Noleggio e materiale
+image_alt: Rider sceglie la misura giusta dell'ala per gli alisei di Essaouira, Marocco
+---
+Rider più pesante o vento più leggero = ala più grande e più volume; aliseo forte pomeridiano = ala compatta. Quadro per ~70 kg: vento leggero (8–12 nodi) **5,0–6,0 m²**; moderato (12–18) **4,0–5,0 m²**; forte (18–25+) **3,0–4,0 m²**. Principianti: volume ≈ **peso + 10–20 L** per galleggiare in stabilità; intermedi ≈ peso a +10 L.
+
+A Essaouira il vento è spesso leggero al mattino e cresce nel pomeriggio: il nostro team regola ala, tavola e foil ogni giorno (a volte tra mattina e pomeriggio) con attrezzatura **2027 Duotone ed Eleveight** in [lezioni](@lessons) e [noleggio](@rental).
+
+> Indicaci peso e livello su [WhatsApp](wa:) e prepariamo il tuo set ideale.
+
+=== nl ===
+slug: boardvolume-foilmaat-wingmaat-wingfoil-essaouira
+title: Boardvolume, foilmaat en wingmaat voor wingfoilen in Essaouira (gids per gewicht)
+description: Praktische gids voor wingmaat, boardvolume en foil bij wingfoilen in Essaouira per gewicht en windkracht (passaat, ochtend vs middag), voorbeelden met 2027 Duotone & Eleveight.
+category: Verhuur & Materiaal
+image_alt: Rider kiest de juiste wingmaat voor de passaat in Essaouira, Marokko
+---
+Zwaardere rider of lichtere wind = grotere wing en meer boardvolume; sterke middagpassaat = compacte wing. Kader voor ~70 kg: lichte wind (8–12 knopen) **5,0–6,0 m²**; matig (12–18) **4,0–5,0 m²**; sterk (18–25+) **3,0–4,0 m²**. Beginners: volume ≈ **lichaamsgewicht + 10–20 L** voor stabiel drijven; gevorderden ≈ gewicht tot +10 L.
+
+In Essaouira is de wind 's ochtends vaak lichter en bouwt 's middags op: ons team stemt wing, board en foil dagelijks af (soms tussen ochtend- en middagsessie) met **2027 Duotone- & Eleveight-materiaal** in [lessen](@lessons) en [verhuur](@rental).
+
+> Geef je gewicht en niveau door via [WhatsApp](wa:) en wij bereiden je ideale set voor.
+
+=== ja ===
+slug: wingfoil-board-volume-foil-size-wing-size-essaouira
+title: エッサウィラの風に合うボードボリューム、フォイルサイズ、ウイングサイズ（体重別ガイド）
+description: エッサウィラでのウイングフォイル向け、体重と風力（貿易風、午前と午後）別のウイングサイズ、ボードボリューム、フォイルの実用ガイド。2027年Duotone・Eleveightの例付き。
+category: レンタル＆装備
+image_alt: モロッコ・エッサウィラの貿易風に適したウイングサイズを選ぶライダー
+---
+体重が重い、または風が弱い場合は大きなウイングとボードボリュームを、午後の強い貿易風ではコンパクトなウイングを選びます。目安は約70kgの場合：弱風（8〜12ノット）**5.0〜6.0m²**、中風（12〜18ノット）**4.0〜5.0m²**、強風（18〜25ノット以上）**3.0〜4.0m²**。初心者は安定した浮力のために**体重＋10〜20L**が目安です。
+
+エッサウィラでは午前は軽風、午後は風が強まることが多いため、当校スタッフは**2027年Duotone・Eleveight装備**を毎日（場合によっては午前と午後の間にも）調整します。[レッスン](@lessons)でも[レンタル](@rental)でも対応します。
+
+> 体重とレベルを[WhatsApp](wa:)でお知らせください。最適なセットをご用意します。
+
+=== zh-CN ===
+slug: wingfoil-board-volume-foil-size-wing-size-essaouira
+title: 索维拉风况下的 Wingfoil 板体积、水翼与风翼尺寸指南（按体重）
+description: 索维拉 Wingfoil 按体重与风力（信风、上午与下午）选择风翼尺寸、板体积与水翼的实用指南，附 2027 年 Duotone 与 Eleveight 示例。
+category: 租赁与装备
+image_alt: 选择适合索维拉信风的风翼尺寸的学员
+---
+体重越重或风越弱，需要越大的风翼与板体积；下午信风强时则用更紧凑的风翼。以约 70 公斤为例：弱风（8–12 节）**5.0–6.0 m²**；中风（12–18 节）**4.0–5.0 m²**；强风（18–25 节以上）**3.0–4.0 m²**。新手为获得稳定浮力，板体积建议约为**体重加 10–20 升**。
+
+索维拉通常上午风较轻、下午增强：本校教练每天（有时在上午与下午课程之间二次调整）用 **2027 年 Duotone 与 Eleveight 装备**为[课程](@lessons)与[租赁](@rental)学员匹配设置。
+
+> 将体重与水平发送至[WhatsApp](wa:)，我们为您准备理想配置。
