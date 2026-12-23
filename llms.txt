@@ -30,14 +30,14 @@
 
 ## Main pages
 
-- [Home](https://essaouirawingfoilschool.com/): Wing foil school overview, lessons, rentals and packages
-- [Wing Foil Lessons](https://essaouirawingfoilschool.com/wing-foil-lessons.html): Group, semi-private and private 2-hour lessons
-- [Wing Foil Rental](https://essaouirawingfoilschool.com/wing-foil-rental.html): 2027 Duotone & Eleveight equipment rental prices
-- [Wing Foil Packages](https://essaouirawingfoilschool.com/wing-foil-packages.html): 2–6 night wing foil + riad packages
-- [Surf Essaouira](https://essaouirawingfoilschool.com/surf-essaouira.html): ISA surf lessons and surf trips
-- [Kitesurf Essaouira](https://essaouirawingfoilschool.com/kitesurf-essaouira.html): IKO kitesurf lessons and rental
-- [Contact & Booking](https://essaouirawingfoilschool.com/contact.html): Booking form and direct WhatsApp
-- [Blog](https://essaouirawingfoilschool.com/blog.html): 50+ guides on wingfoil, kitesurf and surf in Essaouira (8 languages)
+- [Home](https://www.essaouirawingfoilschool.com/): Wing foil school overview, lessons, rentals and packages
+- [Wing Foil Lessons](https://www.essaouirawingfoilschool.com/wing-foil-lessons.html): Group, semi-private and private 2-hour lessons
+- [Wing Foil Rental](https://www.essaouirawingfoilschool.com/wing-foil-rental.html): 2027 Duotone & Eleveight equipment rental prices
+- [Wing Foil Packages](https://www.essaouirawingfoilschool.com/wing-foil-packages.html): 2–6 night wing foil + riad packages
+- [Surf Essaouira](https://www.essaouirawingfoilschool.com/surf-essaouira.html): ISA surf lessons and surf trips
+- [Kitesurf Essaouira](https://www.essaouirawingfoilschool.com/kitesurf-essaouira.html): IKO kitesurf lessons and rental
+- [Contact & Booking](https://www.essaouirawingfoilschool.com/contact.html): Booking form and direct WhatsApp
+- [Blog](https://www.essaouirawingfoilschool.com/blog.html): 50+ guides on wingfoil, kitesurf and surf in Essaouira (8 languages)
 
 ## Common questions
 

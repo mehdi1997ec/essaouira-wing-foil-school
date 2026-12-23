@@ -18,4 +18,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://essaouirawingfoilschool.com/sitemap.xml
+Sitemap: https://www.essaouirawingfoilschool.com/sitemap.xml

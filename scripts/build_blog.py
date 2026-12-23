@@ -30,7 +30,7 @@ from i18n_config import main_path, main_url  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "blog"
-SITE = "https://essaouirawingfoilschool.com"
+SITE = "https://www.essaouirawingfoilschool.com"
 WA = "212601182921"
 TODAY = date.today().isoformat()
 

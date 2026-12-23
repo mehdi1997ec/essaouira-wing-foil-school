@@ -7,7 +7,7 @@ kitesurf-essaouira. Edit the page content in build_subpages.py, not in the HTML.
 import html
 import json
 
-SITE = "https://essaouirawingfoilschool.com/"
+SITE = "https://www.essaouirawingfoilschool.com/"
 WA = "212601182921"
 WA_DISPLAY = "+212 601-182921"
 MAPS_URL = ("https://www.google.com/maps/place/ESSAOUIRA+WING+FOIL+SCHOOL/data=!4m7!3m6!1s0xdad9b57acb857f3:"
