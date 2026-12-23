@@ -18,6 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_blog  # noqa: E402
 import add_img_dims  # noqa: E402
+import clean_urls  # noqa: E402
 from i18n_config import ENABLED, FOLDER, KEYS, MAIN, main_path, main_url  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -301,6 +302,7 @@ def main():
     (ROOT / "sitemap.xml").write_text(build_blog.build_sitemap(arts), encoding="utf-8")
     print("sitemap.xml refreshed")
     add_img_dims.main()
+    clean_urls.main()
     build_css()
 
 

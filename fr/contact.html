@@ -25,7 +25,7 @@
   <meta property="og:site_name" content="Essaouira Wing Foil School" />
   <meta property="og:title" content="Contact et réservation | Essaouira Wing Foil School Maroc" />
   <meta property="og:description" content="Réservez cours et locations de wingfoil, surf ou kitesurf à Essaouira, Maroc. WhatsApp direct, Google Maps sur la plage principale, ouvert de 09h00 à 19h00. Aucun prépaiement." />
-  <meta property="og:url" content="https://www.essaouirawingfoilschool.com/fr/contact" />
+  <meta property="og:url" content="https://www.essaouirawingfoilschool.com/contact" />
   <meta property="og:image" content="https://www.essaouirawingfoilschool.com/assets/gallery/wingfoil-packages-aerial.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contact et réservation | Essaouira Wing Foil School Maroc" />
@@ -35,9 +35,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
   <link rel="manifest" href="../site.webmanifest" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Contexte LLM" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="../assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/flatpickr" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/fr.js" defer></script>
@@ -72,23 +71,23 @@
     .flatpickr-day.flatpickr-disabled{color:#cbd5e1 !important}
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"SportsActivityLocation","name":"Essaouira Wing Foil School","url":"https://www.essaouirawingfoilschool.com/fr/","hasMap":"https://www.google.com/maps/place/ESSAOUIRA+WING+FOIL+SCHOOL/data=!4m7!3m6!1s0xdad9b57acb857f3:0x2223aa5f183cfa81!8m2!3d31.5068083!4d-9.7650142!16s%2Fg%2F11_1b4ndmy!19sChIJ81e4rFebrQ0Rgfo8GF-qIyI","sameAs":["https://www.google.com/maps/place/ESSAOUIRA+WING+FOIL+SCHOOL/data=!4m7!3m6!1s0xdad9b57acb857f3:0x2223aa5f183cfa81!8m2!3d31.5068083!4d-9.7650142!16s%2Fg%2F11_1b4ndmy!19sChIJ81e4rFebrQ0Rgfo8GF-qIyI"],"telephone":"+212601182921","email":"essaouirawingfoil@gmail.com","priceRange":"€€","currenciesAccepted":"EUR, MAD","areaServed":["Essaouira","Sidi Kaouki","Moulay Bouzerktoune","Morocco"],"knowsAbout":["Wing Foil","Wingfoiling","Cours de wingfoil","Location wingfoil","Packages wingfoil","Cours de surf","Cours de kitesurf","Hydrofoil","Essaouira","Morocco"],"brand":[{"@type":"Brand","name":"Duotone"},{"@type":"Brand","name":"Eleveight"}],"award":["IWO Certified Wing Foil School","ISA Certified Coaching","VDWS Certified Instruction","IKO Certified Kitesurf School"],"image":"https://www.essaouirawingfoilschool.com/assets/gallery/wingfoil-packages-aerial.jpg","address":{"@type":"PostalAddress","streetAddress":"Plage principale, boulevard Mohammed V","postalCode":"44000","addressLocality":"Essaouira","addressCountry":"MA"},"geo":{"@type":"GeoCoordinates","latitude":31.5068083,"longitude":-9.7650142},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"19:00"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.essaouirawingfoilschool.com/fr/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://www.essaouirawingfoilschool.com/fr/contact"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Faut-il payer en ligne ?","acceptedAnswer":{"@type":"Answer","text":"Non. Votre créneau est confirmé sur WhatsApp et vous payez sur place en EUR ou en MAD."}},{"@type":"Question","name":"Et s'il n'y a pas de vent ?","acceptedAnswer":{"@type":"Answer","text":"Nous suivons les prévisions chaque jour et déplaçons votre séance sur le meilleur créneau de vent — ou passons au surf les jours calmes."}},{"@type":"Question","name":"L'équipement est-il inclus ?","acceptedAnswer":{"@type":"Answer","text":"Oui — les cours comprennent le matériel Duotone & Eleveight 2027, la combinaison et le casque radio."}},{"@type":"Question","name":"Les grands débutants peuvent-ils réserver ?","acceptedAnswer":{"@type":"Answer","text":"Bien sûr. Choisissez « Jamais essayé » dans le formulaire — nous vous proposerons la bonne formule de cours et la bonne taille d'aile pour votre première séance."}}]}]}
+  {"@context":"https://schema.org","@graph":[{"@type":"SportsActivityLocation","name":"Essaouira Wing Foil School","url":"https://www.essaouirawingfoilschool.com/fr/","hasMap":"https://www.google.com/maps/place/ESSAOUIRA+WING+FOIL+SCHOOL/data=!4m7!3m6!1s0xdad9b57acb857f3:0x2223aa5f183cfa81!8m2!3d31.5068083!4d-9.7650142!16s%2Fg%2F11_1b4ndmy!19sChIJ81e4rFebrQ0Rgfo8GF-qIyI","sameAs":["https://www.google.com/maps/place/ESSAOUIRA+WING+FOIL+SCHOOL/data=!4m7!3m6!1s0xdad9b57acb857f3:0x2223aa5f183cfa81!8m2!3d31.5068083!4d-9.7650142!16s%2Fg%2F11_1b4ndmy!19sChIJ81e4rFebrQ0Rgfo8GF-qIyI"],"telephone":"+212601182921","email":"essaouirawingfoil@gmail.com","priceRange":"€€","currenciesAccepted":"EUR, MAD","areaServed":["Essaouira","Sidi Kaouki","Moulay Bouzerktoune","Morocco"],"knowsAbout":["Wing Foil","Wingfoiling","Cours de wingfoil","Location wingfoil","Packages wingfoil","Cours de surf","Cours de kitesurf","Hydrofoil","Essaouira","Morocco"],"brand":[{"@type":"Brand","name":"Duotone"},{"@type":"Brand","name":"Eleveight"}],"award":["IWO Certified Wing Foil School","ISA Certified Coaching","VDWS Certified Instruction","IKO Certified Kitesurf School"],"image":"https://www.essaouirawingfoilschool.com/assets/gallery/wingfoil-packages-aerial.jpg","address":{"@type":"PostalAddress","streetAddress":"Plage principale, boulevard Mohammed V","postalCode":"44000","addressLocality":"Essaouira","addressCountry":"MA"},"geo":{"@type":"GeoCoordinates","latitude":31.5068083,"longitude":-9.7650142},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"19:00"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.essaouirawingfoilschool.com/fr/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://www.essaouirawingfoilschool.com/contact"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Faut-il payer en ligne ?","acceptedAnswer":{"@type":"Answer","text":"Non. Votre créneau est confirmé sur WhatsApp et vous payez sur place en EUR ou en MAD."}},{"@type":"Question","name":"Et s'il n'y a pas de vent ?","acceptedAnswer":{"@type":"Answer","text":"Nous suivons les prévisions chaque jour et déplaçons votre séance sur le meilleur créneau de vent — ou passons au surf les jours calmes."}},{"@type":"Question","name":"L'équipement est-il inclus ?","acceptedAnswer":{"@type":"Answer","text":"Oui — les cours comprennent le matériel Duotone & Eleveight 2027, la combinaison et le casque radio."}},{"@type":"Question","name":"Les grands débutants peuvent-ils réserver ?","acceptedAnswer":{"@type":"Answer","text":"Bien sûr. Choisissez « Jamais essayé » dans le formulaire — nous vous proposerons la bonne formule de cours et la bonne taille d'aile pour votre première séance."}}]}]}
   </script>
   <link rel="stylesheet" href="../assets/css/tailwind.css" />
 </head>
 <body class="bg-slate-50 font-sans text-ink antialiased">
   <header class="fixed inset-x-0 top-0 z-50 bg-ink/95 backdrop-blur-xl shadow-md">
     <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navigation principale">
-      <a href="./" class="flex items-center gap-3 text-white"><img src="../assets/logo-white.png" alt="Essaouira Wing Foil School" class="h-12 w-auto" width="1024" height="1024" /><span class="hidden text-xs font-semibold leading-tight tracking-[0.22em] sm:inline notranslate">ESSAOUIRA<br />WING FOIL SCHOOL</span></a>
+      <a href=".././" class="flex items-center gap-3 text-white"><img src="../assets/logo-white.png" alt="Essaouira Wing Foil School" class="h-12 w-auto" width="1024" height="1024" /><span class="hidden text-xs font-semibold leading-tight tracking-[0.22em] sm:inline notranslate">ESSAOUIRA<br />WING FOIL SCHOOL</span></a>
       <ul class="hidden items-center gap-5 text-[13px] font-medium text-white/85 xl:flex 2xl:text-sm">
-        <li><a href="./" class="hover:text-gold">Accueil</a></li>
-        <li><a href="cours-wingfoil-essaouira" class="hover:text-gold">Cours de wingfoil</a></li>
-        <li><a href="location-wingfoil-essaouira" class="hover:text-gold">Location wingfoil</a></li>
-        <li><a href="packages-wingfoil-essaouira" class="hover:text-gold">Packages wingfoil</a></li>
-        <li><a href="surf-essaouira" class="hover:text-gold">Surf</a></li>
-        <li><a href="kitesurf-essaouira" class="hover:text-gold">Kitesurf</a></li>
-        <li><a href="blog" class="hover:text-gold">Blog</a></li>
-        <li><a href="contact" class="text-gold" aria-current="page">Contact</a></li>
+        <li><a href=".././" class="hover:text-gold">Accueil</a></li>
+        <li><a href="../wing-foil-lessons" class="hover:text-gold">Cours de wingfoil</a></li>
+        <li><a href="../wing-foil-rental" class="hover:text-gold">Location wingfoil</a></li>
+        <li><a href="../wing-foil-packages" class="hover:text-gold">Packages wingfoil</a></li>
+        <li><a href="../surf-essaouira" class="hover:text-gold">Surf</a></li>
+        <li><a href="../kitesurf-essaouira" class="hover:text-gold">Kitesurf</a></li>
+        <li><a href="../blog" class="hover:text-gold">Blog</a></li>
+        <li><a href="../contact" class="text-gold" aria-current="page">Contact</a></li>
       </ul>
       <div class="flex items-center gap-3">
         <div data-lang-switcher class="min-h-[44px] min-w-[92px]"></div>
@@ -98,14 +97,14 @@
     </nav>
     <div id="mobile-menu" class="hidden border-t border-white/10 bg-ink/95 xl:hidden">
       <ul class="flex flex-col px-5 py-4 text-base font-medium text-white">
-        <li><a href="./" class="block border-b border-white/10 py-3">Accueil</a></li>
-        <li><a href="cours-wingfoil-essaouira" class="block border-b border-white/10 py-3">Cours de wingfoil</a></li>
-        <li><a href="location-wingfoil-essaouira" class="block border-b border-white/10 py-3">Location wingfoil</a></li>
-        <li><a href="packages-wingfoil-essaouira" class="block border-b border-white/10 py-3">Packages wingfoil</a></li>
-        <li><a href="surf-essaouira" class="block border-b border-white/10 py-3">Surf</a></li>
-        <li><a href="kitesurf-essaouira" class="block border-b border-white/10 py-3">Kitesurf</a></li>
-        <li><a href="blog" class="block border-b border-white/10 py-3">Blog</a></li>
-        <li><a href="contact" class="block py-3 text-gold">Contact</a></li>
+        <li><a href=".././" class="block border-b border-white/10 py-3">Accueil</a></li>
+        <li><a href="../wing-foil-lessons" class="block border-b border-white/10 py-3">Cours de wingfoil</a></li>
+        <li><a href="../wing-foil-rental" class="block border-b border-white/10 py-3">Location wingfoil</a></li>
+        <li><a href="../wing-foil-packages" class="block border-b border-white/10 py-3">Packages wingfoil</a></li>
+        <li><a href="../surf-essaouira" class="block border-b border-white/10 py-3">Surf</a></li>
+        <li><a href="../kitesurf-essaouira" class="block border-b border-white/10 py-3">Kitesurf</a></li>
+        <li><a href="../blog" class="block border-b border-white/10 py-3">Blog</a></li>
+        <li><a href="../contact" class="block py-3 text-gold">Contact</a></li>
       </ul>
     </div>
   </header>
@@ -286,7 +285,7 @@
         <img src="../assets/logos/the-hunter.jpg" alt="The Hunter" width="44" height="44" loading="lazy" class="h-11 w-11 rounded-full object-cover ring-2 ring-gold" />
         <span>Site créé par <strong class="text-base font-extrabold tracking-wide text-gold">The Hunter</strong></span>
       </div>
-      <a href="./" class="text-center font-semibold text-gold hover:underline sm:text-right">← Retour à l'accueil</a>
+      <a href=".././" class="text-center font-semibold text-gold hover:underline sm:text-right">← Retour à l'accueil</a>
     </div>
   </footer>
   <script>

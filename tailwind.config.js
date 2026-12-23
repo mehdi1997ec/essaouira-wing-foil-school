@@ -13,8 +13,8 @@ module.exports = {
         gold: { DEFAULT: '#FF653D', dark: '#E5532D' },
       },
       fontFamily: {
-        sans: ['Barlow', 'system-ui', 'sans-serif'],
-        display: ['"Barlow Condensed"', 'Barlow', 'sans-serif'],
+        sans: ['Barlow', '"Barlow Fallback"', 'system-ui', 'sans-serif'],
+        display: ['"Barlow Condensed"', '"Barlow Condensed Fallback"', 'Barlow', 'sans-serif'],
       },
     },
   },

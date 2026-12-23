@@ -425,9 +425,8 @@ def head(lang, title, desc, path, alternates, image, image_alt, og_type, jsonld)
   <meta name="twitter:image" content="{abs_url(image)}" />
   <link rel="icon" type="image/png" href="{pre}favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="{pre}apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="{pre}assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{pre}assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
   <style>{STYLE}</style>
   <script type="application/json" id="lang-alternates">{alt_json}</script>
   <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
