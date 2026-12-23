@@ -4,6 +4,6 @@
   "private": true,
   "description": "Static website for Essaouira Wing Foil School",
   "scripts": {
-    "dev": "python -m http.server 5500"
+    "dev": "python scripts/dev_server.py"
   }
 }
